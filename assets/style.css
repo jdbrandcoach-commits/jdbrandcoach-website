@@ -78,3 +78,8 @@ summary{font-weight:700;color:var(--navy);cursor:pointer;padding:14px 0;min-heig
 .work-card{text-decoration:none;display:block}
 .work-card:hover{border-color:var(--orange)}
 @media(max-width:900px){.case-grid{grid-template-columns:1fr}.arch{grid-template-columns:1fr 1fr}.case-head{grid-template-columns:1fr}}
+.sr-hero{background:#fff;padding:56px 0 64px;border-bottom:1px solid var(--line)}
+.sr-logo{width:min(340px,72vw);margin-bottom:26px}
+.sr-tag{font-size:clamp(28px,4.6vw,48px);line-height:1.25;color:var(--navy);font-weight:800;margin:10px 0}
+.sr-purple{color:#3B2A6D}.sr-price{font-size:44px;font-weight:900;color:var(--navy);margin:6px 0}
+.module{border-top:2px solid #3B2A6D;padding:34px 0 6px}.module ol{padding-left:1.4em}.module li{margin:12px 0}.module li span{color:var(--mut);display:block}
