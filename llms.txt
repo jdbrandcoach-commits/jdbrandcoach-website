@@ -2,6 +2,7 @@
 > JD (Jasal Dad) is a Brand Architect & Founder Advisor helping founders in India and the UAE build and scale brands through strategy, positioning and growth systems.
 - [Home](https://jdbrandcoach.com/): positioning and selected work
 - [Services](https://jdbrandcoach.com/services/): brand strategy, positioning, architecture, growth systems, founder advisory, START RIGHT
+- [Selected Work](https://jdbrandcoach.com/work/): La Moda, Online Computers, Rasheeda, Educare case studies, honestly attributed
 - [About](https://jdbrandcoach.com/about/): about Jasal Dad
 - [BBC](https://jdbrandcoach.com/bbc/): Brandico Business Club WhatsApp community
 - [Blog](https://jdbrandcoach.com/blog/): founder brand strategy articles
@@ -10,3 +11,5 @@ Agency (separate): https://brandico.in
 - [Views vs Trust: Why I'm Walking Slow](https://jdbrandcoach.com/blog/views-vs-trust/)
 - [Personal Branding for Malayali Founders in the UAE](https://jdbrandcoach.com/blog/personal-branding-malayali-founders-uae/)
 - [Brand Strategy vs Logo: What Founders Get Wrong](https://jdbrandcoach.com/blog/brand-strategy-vs-logo/)
+
+- [Brand Architecture Explained](https://jdbrandcoach.com/blog/brand-architecture-explained/)
