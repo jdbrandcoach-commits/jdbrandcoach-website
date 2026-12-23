@@ -14,3 +14,14 @@ els.forEach(function(e,i){e.classList.add('rv');e.style.transitionDelay=((i%4)*6
 var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}});},{threshold:.12,rootMargin:'0px 0px -40px 0px'});
 els.forEach(function(e){io.observe(e);});
 }})();
+(function(){var A={'START RIGHT':'Practical business learning in Malayalam: 10 episodes, journal, webinar/Q&A and community. Enquire on WhatsApp for current batch details.','JD 360 Audit':'Evidence-first diagnosis of brand, digital, funnel and competitors with a 30/60/90 roadmap. Scoped after discovery.','Personal Branding':'For owners, entrepreneurs and professionals: positioning, profile system, content pillars and authority pathway.','BBC':'Brandico Business Club is JD free founder community on WhatsApp: weekly lessons and brand teardowns.','Speaking':'JD trains sales and leadership teams. Share team size, topic and city on WhatsApp.','Price':'Fees are scoped after a short discovery conversation, based on work required. No hidden price, no pressure.'};
+var w=document.createElement('div');w.className='ask-jd';w.innerHTML='<button class="ask-jd-btn" aria-label="Ask JD" aria-expanded="false"><img src="/assets/jd-avatar-ask.svg" alt="JD avatar — Ask JD" width="64" height="64"></button><span class="ask-bubble">Ask JD 👋</span>';
+var p=document.createElement('div');p.className='ask-panel';p.hidden=true;p.setAttribute('role','dialog');p.setAttribute('aria-label','Ask JD panel');
+p.innerHTML='<button class="ask-close" aria-label="Close">×</button><h3>Hi, I am JD.</h3><p>Ask a quick question, or connect directly.</p><div class="ask-qs">'+Object.keys(A).map(function(k){return '<button type="button" data-q="'+k+'">'+k+'</button>'}).join('')+'</div><div class="ask-answer">Choose a topic above.</div><input type="text" placeholder="Your business + main challenge" aria-label="Your question"><a class="btn ask-send" target="_blank" rel="noopener" href="https://wa.me/971503161498?text=Hi%20JD%2C%20I%20have%20a%20question.">Connect JD on WhatsApp</a>';
+document.body.appendChild(w);document.body.appendChild(p);
+var btn=w.querySelector('.ask-jd-btn');
+btn.addEventListener('click',function(){p.hidden=!p.hidden;btn.setAttribute('aria-expanded',String(!p.hidden));w.querySelector('.ask-bubble').style.display=p.hidden?'':'none';});
+p.querySelector('.ask-close').addEventListener('click',function(){p.hidden=true;btn.setAttribute('aria-expanded','false');w.querySelector('.ask-bubble').style.display='';});
+p.querySelectorAll('[data-q]').forEach(function(b){b.addEventListener('click',function(){p.querySelector('.ask-answer').textContent=A[b.dataset.q];});});
+p.querySelector('input').addEventListener('input',function(e){p.querySelector('.ask-send').href='https://wa.me/971503161498?text='+encodeURIComponent('Hi JD, '+e.target.value);});
+})();
