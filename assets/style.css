@@ -245,3 +245,19 @@ nav a::after{transition:none}
 @media(max-width:900px){.hero{padding:40px 0 0}.hero .grid{gap:8px}.hero img.photo.hero-full{width:min(360px,84vw);margin:0 auto}}
 .hero-figure{animation:none}
 .hero img.photo.hero-full{animation:none}
+
+/* case brand images */
+.work-card{overflow:hidden;padding-top:0}
+.work-card .case-img{display:block;width:calc(100% + 52px);max-width:none;margin:0 -26px 20px;height:210px;object-fit:cover;object-position:center top}
+.work-card .case-img.logo{object-fit:contain;background:#fff;padding:18px;box-sizing:border-box}
+.work-card .case-img.cover{object-fit:cover}
+.case-visual{margin:22px 0;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:#fff}
+.case-visual img{display:block;width:100%}
+.case-visual.logo-strip img{max-height:240px;object-fit:contain;padding:28px;box-sizing:border-box}
+.case-visual figcaption{padding:10px 16px}
+.work-card .case-img.secondary{height:120px;margin-top:-8px;border-radius:12px;width:100%;margin-left:0;margin-right:0}
+.case-photos{display:grid;grid-template-columns:1.4fr 1fr;gap:16px;margin:22px 0}
+.case-photos figure{margin:0;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:#fff}
+.case-photos img{display:block;width:100%;height:320px;object-fit:cover}
+.case-photos figcaption{padding:10px 16px}
+@media(max-width:640px){.case-photos{grid-template-columns:1fr}.case-photos img{height:240px}}
