@@ -261,3 +261,5 @@ nav a::after{transition:none}
 .case-photos img{display:block;width:100%;height:320px;object-fit:cover}
 .case-photos figcaption{padding:10px 16px}
 @media(max-width:640px){.case-photos{grid-template-columns:1fr}.case-photos img{height:240px}}
+
+.metrics-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px;margin:22px 0}.metric-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px}.metric-card strong{display:block;font-size:30px;color:var(--navy,#0A2A5C)}.metric-card span{color:#5b6b82;font-size:14px}.poster-row{display:flex;gap:22px;flex-wrap:wrap;align-items:flex-start}.poster-row figure{flex:1 1 280px;max-width:420px}.wide-fig{margin:28px 0}.wide-fig img{width:100%;border-radius:22px;box-shadow:0 18px 40px rgba(7,29,64,.16)}.wide-fig figcaption{margin-top:10px;font-size:14px}
