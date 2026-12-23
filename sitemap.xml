@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://jdbrandcoach.com/</loc><lastmod>2026-12-23</lastmod></url>
-<url><loc>https://jdbrandcoach.com/services/</loc><lastmod>2026-12-23</lastmod></url>
-<url><loc>https://jdbrandcoach.com/work/</loc><lastmod>2026-12-23</lastmod></url>
-<url><loc>https://jdbrandcoach.com/start-right/</loc><lastmod>2026-12-23</lastmod></url>
-<url><loc>https://jdbrandcoach.com/about/</loc><lastmod>2026-12-23</lastmod></url>
-<url><loc>https://jdbrandcoach.com/bbc/</loc><lastmod>2026-12-23</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<url><loc>https://jdbrandcoach.com/</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://jdbrandcoach.com/assets/jd-hero-original.svg</image:loc></image:image><image:image><image:loc>https://jdbrandcoach.com/assets/case-la-moda.svg</image:loc></image:image><image:image><image:loc>https://jdbrandcoach.com/assets/case-lamodans-team.svg</image:loc></image:image><image:image><image:loc>https://jdbrandcoach.com/assets/jd-training-studio-room.svg</image:loc></image:image></url>
+<url><loc>https://jdbrandcoach.com/services/</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://jdbrandcoach.com/assets/jd-services.svg</image:loc></image:image><image:image><image:loc>https://jdbrandcoach.com/assets/jd-poster-visibility-ability.svg</image:loc></image:image></url>
+<url><loc>https://jdbrandcoach.com/work/</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://jdbrandcoach.com/assets/case-la-moda.svg</image:loc></image:image><image:image><image:loc>https://jdbrandcoach.com/assets/case-online-computers.svg</image:loc></image:image><image:image><image:loc>https://jdbrandcoach.com/assets/case-rasheeda-revenue-engine.svg</image:loc></image:image><image:image><image:loc>https://jdbrandcoach.com/assets/case-educare-cover.svg</image:loc></image:image><image:image><image:loc>https://jdbrandcoach.com/assets/case-lamodans-team.svg</image:loc></image:image></url>
+<url><loc>https://jdbrandcoach.com/start-right/</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://jdbrandcoach.com/assets/start-right-poster-light.svg</image:loc></image:image></url>
+<url><loc>https://jdbrandcoach.com/about/</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://jdbrandcoach.com/assets/jd-about.svg</image:loc></image:image></url>
+<url><loc>https://jdbrandcoach.com/bbc/</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://jdbrandcoach.com/assets/jd-speaking.svg</image:loc></image:image><image:image><image:loc>https://jdbrandcoach.com/assets/bbc-logo.svg</image:loc></image:image></url>
 <url><loc>https://jdbrandcoach.com/blog/</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://jdbrandcoach.com/blog/brand-architecture-explained/</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://jdbrandcoach.com/blog/brand-strategy-vs-logo/</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://jdbrandcoach.com/blog/personal-branding-malayali-founders-uae/</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://jdbrandcoach.com/blog/views-vs-trust/</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://jdbrandcoach.com/contact/</loc><lastmod>2026-12-23</lastmod></url>
-<url><loc>https://jdbrandcoach.com/videos/</loc><lastmod>2026-12-23</lastmod></url>
+<url><loc>https://jdbrandcoach.com/videos/</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://jdbrandcoach.com/assets/jd-showcase-sales-training.svg</image:loc></image:image><image:image><image:loc>https://jdbrandcoach.com/assets/jd-showcase-leadership-session.svg</image:loc></image:image></url>
 </urlset>
