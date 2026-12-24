@@ -2,7 +2,7 @@
 > JD (Jasal Dad) is a Brand Architect & Founder Advisor helping founders in India and the UAE build and scale brands through strategy, positioning and growth systems. Clarity before creativity; diagnosis before prescription.
 - [Home](https://jdbrandcoach.com/): positioning, services, selected work, JD 360° audit
 - [Services](https://jdbrandcoach.com/services/): brand strategy, positioning, architecture, personal branding, growth/funnel systems, founder advisory, START RIGHT
-- [Selected Work](https://jdbrandcoach.com/work/): La Moda, Online Computers, Rasheeda Wedding Centre, Educare Virtual School, BOGEY Identity Apparel case studies, honestly attributed
+- [Selected Work](https://jdbrandcoach.com/work/): Rasheeda Wedding Centre, Online Computers, La Moda, BOGEY Identity Apparel, Educare Virtual School case studies, honestly attributed
 - [START RIGHT](https://jdbrandcoach.com/start-right/): Malayalam practical business course, 10 recorded episodes, 3 modules, Practical Founder Journal; fee on WhatsApp enquiry (no published price)
 - [About](https://jdbrandcoach.com/about/): about Jasal Dad (JD)
 - [BBC](https://jdbrandcoach.com/bbc/): Brandico Business Club WhatsApp community
@@ -15,6 +15,11 @@
 - [Contact](https://jdbrandcoach.com/contact/): book a strategy call
 Contact: jdbrandcoach@gmail.com · WhatsApp +971 50 316 1498 (UAE, primary) · +91 97461 83413 (India)
 Profiles: LinkedIn https://www.linkedin.com/in/jdbrandcoach/ · Instagram https://www.instagram.com/jd_brandcoach/ · YouTube https://www.youtube.com/@jdbrandcoach · Facebook https://www.facebook.com/Jdbrandcoach · Threads https://www.threads.net/@jd_brandcoach
+## Profiles and citations
+- SpeakerHub: https://speakerhub.com/speaker/jd-brandcoach
+- Medium: https://medium.com/@jdbrandcoach
+- F6S (Brandico): https://www.f6s.com/brandico-branding
+- Clutch (Brandico): https://clutch.co/profile/brandico-branding
 Agency (separate): https://brandico.in
 
 - Watch: https://jdbrandcoach.com/videos/ — selected JD founder lessons, training and showcase videos.
@@ -28,7 +33,7 @@ Agency (separate): https://brandico.in
 - Languages: Malayalam and English.
 - Method: Clarity before creativity; positioning before promotion; systems before scaling; diagnosis before prescription. Start Right, Sell Better, Scale Smarter, Sustain Longer.
 - Rasheeda result (JD-supplied, approved for publication, Dec–Apr): ₹5,78,693 revenue, 441 orders from a 20+ year offline boutique rebuilt online.
-- Case anchors: https://jdbrandcoach.com/work/#rasheeda · #online-computers · #la-moda · #educare · #bogey
+- Case anchors (canonical order): Rasheeda https://jdbrandcoach.com/work/#rasheeda · Online Computers https://jdbrandcoach.com/work/#online-computers · La Moda https://jdbrandcoach.com/work/#la-moda · Bogey https://jdbrandcoach.com/work/#bogey · Educare https://jdbrandcoach.com/work/#educare
 - Selected work: La Moda brand architecture, Online Computers sales systems (client-reported index), Rasheeda Wedding Centre online store, Educare Virtual School foundations, BOGEY Identity Apparel online vertical (JD-reported first-month orders in source videos).
 - Start: WhatsApp +971 50 316 1498 with business name and main challenge, or request the free Brand Clarity Scorecard.
 
